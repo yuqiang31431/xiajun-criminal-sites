@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://yuqiang31431.github.io/xiajun-criminal-sites/sitemap-index.xml
