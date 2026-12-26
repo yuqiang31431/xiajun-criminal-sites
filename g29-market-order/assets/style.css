@@ -417,3 +417,27 @@ body.tpl-10 .lawyer img{
 }
 body.tpl-8 .hero-portrait img,
 body.tpl-8 .lawyer img{mix-blend-mode:normal}
+
+/* ===== 统一相框吻合度：使用抠图紧裁后的真实比例 ===== */
+body.tpl-7 .hero-portrait img,
+body.tpl-7 .lawyer img,
+body.tpl-8 .hero-portrait img,
+body.tpl-8 .lawyer img,
+body.tpl-9 .hero-portrait img,
+body.tpl-9 .lawyer img,
+body.tpl-10 .hero-portrait img,
+body.tpl-10 .lawyer img{
+  aspect-ratio:584 / 873;
+  height:auto;
+  object-fit:cover;
+  object-position:center bottom;
+  background:var(--portrait-bg);
+}
+body.tpl-7 .hero-portrait,
+body.tpl-8 .hero-portrait,
+body.tpl-9 .hero-portrait,
+body.tpl-10 .hero-portrait{line-height:0}
+body.tpl-7 .hero-portrait img,
+body.tpl-8 .hero-portrait img,
+body.tpl-9 .hero-portrait img,
+body.tpl-10 .hero-portrait img{display:block}
